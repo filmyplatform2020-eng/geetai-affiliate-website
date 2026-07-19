@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GeetAI Studio — Curated AI tools, SaaS deals, and affiliate products that actually work. Honest reviews and top picks.">
+  <meta name="theme-color" content="#0a0e27">
+  <meta property="og:title" content="GeetAI Studio — AI Tools & Deals That Actually Work">
+  <meta property="og:description" content="Curated AI tools, SaaS deals, and affiliate products that actually work.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://geetaistudio.com">
+  <title>GeetAI Studio — AI Tools & Deals That Actually Work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="nav" role="banner">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="GeetAI Studio Home">
+        GeetAI<span class="logo-dot"></span>Studio
+      </a>
+
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="deals/amazon-deals.html">Top Deals</a>
+        <a href="deals/saas-tools.html">AI Tools</a>
+        <a href="deals/saas-tools.html">SaaS Products</a>
+        <a href="#newsletter">Blog</a>
+        <a href="#footer">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
+          ☀️
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="content">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="pulse" aria-hidden="true"></span>
+          New deals added weekly
+        </div>
+        <h1 id="hero-heading">
+          AI Tools &amp; Deals That <span class="highlight">Actually Work</span>
+        </h1>
+        <p>
+          Handpicked AI products, SaaS tools, and Amazon deals — tested, reviewed, and shared so you never pay full price.
+        </p>
+        <div class="hero-cta">
+          <a href="deals/amazon-deals.html" class="btn btn-primary">Browse Top Deals</a>
+          <a href="deals/saas-tools.html" class="btn btn-secondary">Explore AI Tools</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Deals Section -->
+    <section class="section featured" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="featured-heading">Featured Deals</h2>
+          <p>Top picks this week — limited-time offers you should not miss</p>
+        </div>
+        <div class="product-grid" id="featured-grid" role="list">
+          <!-- Populated by products.js -->
+        </div>
+        <div style="text-align:center;margin-top:2rem;">
+          <a href="deals/amazon-deals.html" class="btn btn-secondary">View All Deals &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-inner">
+          <h2 id="newsletter-heading">Never Miss a Deal</h2>
+          <p>One email per week with the best AI tool launches, SaaS discounts, and Amazon deals. No spam.</p>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" placeholder="you@email.com" required autocomplete="email">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p class="newsletter-success" id="newsletter-success" role="status">Welcome aboard! Check your inbox.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GeetAI Studio</h3>
+          <p>Curating the best AI tools, SaaS products, and tech deals. Every product is hand-tested before we recommend it.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="deals/amazon-deals.html">Top Deals</a>
+          <a href="deals/saas-tools.html">AI Tools</a>
+          <a href="deals/saas-tools.html">SaaS Products</a>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Affiliate Disclosure</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 GeetAI Studio. All rights reserved.</p>
+        <p class="footer-disclosure">
+          <strong>Affiliate Disclosure:</strong> Some links on this site are affiliate links. If you click and make a purchase, we may earn a small commission at no extra cost to you. We only recommend products we have tested or researched thoroughly. As an Amazon Associate, we earn from qualifying purchases.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      populateAmazonGrid("#featured-grid", amazonProducts);
+    });
+  </script>
+</body>
+</html>

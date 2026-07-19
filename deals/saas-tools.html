@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Best SaaS tools and AI products — curated by GeetAI Studio. Find the right tools for development, design, marketing, and more.">
+  <meta name="theme-color" content="#0a0e27">
+  <title>SaaS & AI Tools — GeetAI Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="nav" role="banner">
+    <div class="container">
+      <a href="../index.html" class="nav-logo" aria-label="GeetAI Studio Home">
+        GeetAI<span class="logo-dot"></span>Studio
+      </a>
+
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="amazon-deals.html">Top Deals</a>
+        <a href="saas-tools.html" class="active">AI Tools</a>
+        <a href="saas-tools.html">SaaS Products</a>
+        <a href="../index.html#newsletter">Blog</a>
+        <a href="../index.html#footer">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
+          ☀️
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li>SaaS &amp; AI Tools</li>
+          </ol>
+        </nav>
+        <h1>SaaS &amp; AI Tools</h1>
+        <p>Discover the best SaaS products and AI tools for development, design, marketing, business, and more.</p>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="filters-bar" data-grid-target="saas-grid">
+          <div class="filter-group" role="group" aria-label="Filter by category">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All Tools</button>
+            <button class="filter-btn" data-filter="AI" aria-pressed="false">AI</button>
+            <button class="filter-btn" data-filter="Development" aria-pressed="false">Development</button>
+            <button class="filter-btn" data-filter="Marketing" aria-pressed="false">Marketing</button>
+            <button class="filter-btn" data-filter="Design" aria-pressed="false">Design</button>
+            <button class="filter-btn" data-filter="Business" aria-pressed="false">Business</button>
+          </div>
+          <div>
+            <label for="saas-sort" class="sr-only">Sort by</label>
+            <select class="sort-select" id="saas-sort">
+              <option value="default">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="saas-grid" role="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 GeetAI Studio. All rights reserved.</p>
+        <p class="footer-disclosure">
+          <strong>Affiliate Disclosure:</strong> Some links on this site are affiliate links. If you click and make a purchase, we may earn a small commission at no extra cost to you.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      populateSaaSGrid("#saas-grid", saasProducts);
+    });
+  </script>
+</body>
+</html>

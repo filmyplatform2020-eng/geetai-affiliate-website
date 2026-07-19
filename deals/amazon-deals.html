@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Top Amazon deals on electronics, audio, wearables and more — curated by GeetAI Studio. Save big with verified discounts.">
+  <meta name="theme-color" content="#0a0e27">
+  <title>Top Amazon Deals — GeetAI Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="nav" role="banner">
+    <div class="container">
+      <a href="../index.html" class="nav-logo" aria-label="GeetAI Studio Home">
+        GeetAI<span class="logo-dot"></span>Studio
+      </a>
+
+      <nav class="nav-links" id="nav-links" role="navigation" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="amazon-deals.html" class="active">Top Deals</a>
+        <a href="saas-tools.html">AI Tools</a>
+        <a href="saas-tools.html">SaaS Products</a>
+        <a href="../index.html#newsletter">Blog</a>
+        <a href="../index.html#footer">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
+          ☀️
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li>Top Deals</li>
+          </ol>
+        </nav>
+        <h1>Top Amazon Deals</h1>
+        <p>Verified discounts on gadgets, electronics, audio gear, and more. Updated daily.</p>
+      </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="filters-bar" data-grid-target="amazon-grid">
+          <div class="filter-group" role="group" aria-label="Filter by category">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All Deals</button>
+            <button class="filter-btn" data-filter="audio" aria-pressed="false">Audio</button>
+            <button class="filter-btn" data-filter="electronics" aria-pressed="false">Electronics</button>
+            <button class="filter-btn" data-filter="wearables" aria-pressed="false">Wearables</button>
+          </div>
+          <div>
+            <label for="amazon-sort" class="sr-only">Sort by</label>
+            <select class="sort-select" id="amazon-sort">
+              <option value="default">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount-desc">Biggest Discount</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid wide" id="amazon-grid" role="list"></div>
+
+        <!-- Load More Placeholder -->
+        <div style="text-align:center;margin-top:2.5rem;display:none;" id="load-more-wrap">
+          <button class="btn btn-secondary" id="load-more-btn">Load More Deals</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2026 GeetAI Studio. All rights reserved.</p>
+        <p class="footer-disclosure">
+          <strong>Affiliate Disclosure:</strong> Some links on this site are affiliate links. If you click and make a purchase, we may earn a small commission at no extra cost to you. As an Amazon Associate, we earn from qualifying purchases.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/products.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      populateAmazonGrid("#amazon-grid", amazonProducts);
+    });
+  </script>
+</body>
+</html>
