@@ -1,0 +1,77 @@
+# ─────────────────────────────────────────────────────────────
+# GEETAI STUDIO — SECURITY .gitignore
+# Protects all credentials, secrets, and build artifacts.
+# Applied to geetaistudio-website repo (and reused project-wide).
+# ─────────────────────────────────────────────────────────────
+
+# ---- Credentials / Secrets (NEVER commit) --------------------
+.env
+.env.*
+!.env.example
+*.env.local
+*.pem
+*.key
+!*.key.pub
+*.p12
+*.pfx
+*.jks
+.credentials*
+creds*
+secrets*
+*vault*
+*.password*
+*id_rsa*
+*.kubeconfig
+.aws/
+.gcloud/
+.ssh/
+.netrc
+
+# ---- API keys / tokens in any file (defense in depth) --------
+*_api_key.json
+*token*.json
+*secret*.json
+*credential*.json
+*accounts_master*.json
+*MASTER_PLATFORMS_DB*.json
+*mastodon_tokens*.json
+*ALL_ACCOUNTS_MASTER*.json
+
+# ---- Python / Node dependency + build dirs -------------------
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+node_modules/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- IDE / OS -------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+.Trash/
+
+# ---- Logs (may contain accidental secrets) -------------------
+*.log
+logs/
+**/logs/
+
+# ---- Local data / generated -----------------------------------
+*.xlsx
+*.csv
+!data/*.csv
+backups/
+**/backup/
+*.tar.gz
+*.zip

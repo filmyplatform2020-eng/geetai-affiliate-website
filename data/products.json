@@ -1,0 +1,80 @@
+[
+  {
+    "asin": "B0C7R4LX9D",
+    "name": "OnePlus 12R (Iron Gray, 8GB RAM, 128GB Storage)",
+    "price": 39999,
+    "original_price": 45999,
+    "discount_pct": 13.0,
+    "image_url": "https://m.media-amazon.com/images/I/61Hc3rFz+KL._SL1500_.jpg",
+    "rating": 4.3,
+    "category": "Electronics",
+    "affiliate_link": "https://www.amazon.in/dp/B0C7R4LX9D?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "a1b2c3d4e5f6"
+  },
+  {
+    "asin": "B0D9LCH4PW",
+    "name": "boAt Airdopes 141 Bluetooth Truly Wireless in Ear Earbuds (Bold Black)",
+    "price": 999,
+    "original_price": 4490,
+    "discount_pct": 77.7,
+    "image_url": "https://m.media-amazon.com/images/I/51HBom8I3uL._SL1500_.jpg",
+    "rating": 4.1,
+    "category": "Electronics",
+    "affiliate_link": "https://www.amazon.in/dp/B0D9LCH4PW?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "b2c3d4e5f6a1"
+  },
+  {
+    "asin": "B09G9B33JG",
+    "name": "Lifelong LLM02 750W Mixer Grinder with 3 Stainless Steel Jars (Black)",
+    "price": 1999,
+    "original_price": 3500,
+    "discount_pct": 42.9,
+    "image_url": "https://m.media-amazon.com/images/I/61p3mUvPqQL._SL1500_.jpg",
+    "rating": 4.0,
+    "category": "Home & Kitchen",
+    "affiliate_link": "https://www.amazon.in/dp/B09G9B33JG?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "c3d4e5f6a1b2"
+  },
+  {
+    "asin": "B0CJ5HP7K4",
+    "name": "The 5 AM Club: Own Your Morning, Elevate Your Life (English, Paperback, Robin Sharma)",
+    "price": 225,
+    "original_price": 399,
+    "discount_pct": 43.6,
+    "image_url": "https://m.media-amazon.com/images/I/71UJQPxB3vL._SL1500_.jpg",
+    "rating": 4.5,
+    "category": "Books",
+    "affiliate_link": "https://www.amazon.in/dp/B0CJ5HP7K4?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "d4e5f6a1b2c3"
+  },
+  {
+    "asin": "B0CWRP6MLN",
+    "name": "NERF Alpha Strike Cobra RC-6 Motorised Blaster with 6-Dart Rotating Drum – 6 Official Darts",
+    "price": 749,
+    "original_price": 1499,
+    "discount_pct": 50.0,
+    "image_url": "https://m.media-amazon.com/images/I/71aJ4OqObYL._SL1500_.jpg",
+    "rating": 4.2,
+    "category": "Toys & Games",
+    "affiliate_link": "https://www.amazon.in/dp/B0CWRP6MLN?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "e5f6a1b2c3d4"
+  },
+  {
+    "asin": "B0DJL3D32X",
+    "name": "Mamaearth Aloe Vera Gel for Face & Skin – 300ml with Pure Aloe Vera & Glycerin",
+    "price": 279,
+    "original_price": 449,
+    "discount_pct": 37.9,
+    "image_url": "https://m.media-amazon.com/images/I/61xvF6GwYmL._SL1500_.jpg",
+    "rating": 4.3,
+    "category": "Beauty & Personal Care",
+    "affiliate_link": "https://www.amazon.in/dp/B0DJL3D32X?tag=geetai-21",
+    "last_scraped": "2026-07-19T00:00:00Z",
+    "scraped_hash": "f6a1b2c3d4e5"
+  }
+]

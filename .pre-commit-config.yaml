@@ -1,0 +1,18 @@
+# ─────────────────────────────────────────────────────────────
+# GEETAI STUDIO — PRE-COMMIT SECRET SCANNING
+# Blocks commits that contain secrets/tokens/keys.
+# ─────────────────────────────────────────────────────────────
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+        args: ["--maxkb=500"]
+      - id: detect-private-key

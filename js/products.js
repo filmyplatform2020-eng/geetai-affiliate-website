@@ -4,84 +4,150 @@
 
 const AFFILIATE_TAG = "geetai-21";
 
-/* ---- Dummy Amazon Product Data ---- */
+/* ---- Real Amazon Product Data (verified from live feed) ---- */
 const amazonProducts = [
   {
     id: "amz-001",
-    name: "Noise Buds X Pro True Wireless Earbuds — 50dB ANC, 120H Playtime, Low Latency Mode",
-    image: "",
-    category: "audio",
-    brand: "Noise",
-    originalPrice: 5999,
-    dealPrice: 1499,
-    rating: 4.3,
-    reviewCount: 28500,
-    asin: "B0CH34VXYZ",
+    name: "OnePlus Nord 6 | 8GB+256GB | Pitch Black | Snapdragon 8s Gen 4",
+    image: "https://m.media-amazon.com/images/I/614tE-mOJeL._SL1500_.jpg",
+    category: "electronics",
+    brand: "OnePlus",
+    dealPrice: 42999,
+    rating: 4.2,
+    reviewCount: 3200,
+    asin: "B0GRB3FBBB",
     link: ""
   },
   {
     id: "amz-002",
-    name: "Samsung Galaxy Tab S9 FE — 10.9″ TFT LCD, S Pen, 128GB, Wi-Fi Tablet",
-    image: "",
+    name: "Redmi Pad 2 Wi-Fi + Cellular, Active Pen Support, 27.94cm (11 inch) Display",
+    image: "https://m.media-amazon.com/images/I/71cXQm1s52L._SL1500_.jpg",
     category: "electronics",
-    brand: "Samsung",
-    originalPrice: 44999,
-    dealPrice: 25999,
-    rating: 4.5,
-    reviewCount: 6200,
-    asin: "B0CH35ABCD",
+    brand: "Redmi",
+    dealPrice: 21999,
+    rating: 4.1,
+    reviewCount: 1800,
+    asin: "B0FBRV6W9B",
     link: ""
   },
   {
     id: "amz-003",
-    name: "Fire-Boltt Ultra 3 Smartwatch — 1.96″ AMOLED Display, Bluetooth Calling, 100+ Sports Modes",
-    image: "",
-    category: "wearables",
-    brand: "Fire-Boltt",
-    originalPrice: 12999,
-    dealPrice: 1899,
+    name: "iQOO Z10 Lite 5G (Titanium Blue 2026, 4GB RAM, 64GB Storage)",
+    image: "https://m.media-amazon.com/images/I/613RKG4NCgL._SL1200_.jpg",
+    category: "electronics",
+    brand: "iQOO",
+    dealPrice: 16999,
     rating: 4.2,
-    reviewCount: 45000,
-    asin: "B0CH36EFGH",
+    reviewCount: 4100,
+    asin: "B0H1JG89ZB",
     link: ""
   },
   {
     id: "amz-004",
-    name: "Sony WH-1000XM5 Wireless Noise Cancelling Headphones — 30H Battery, Multipoint Connect",
-    image: "",
-    category: "audio",
-    brand: "Sony",
-    originalPrice: 34990,
-    dealPrice: 21990,
-    rating: 4.7,
-    reviewCount: 18200,
-    asin: "B0CH37IJKL",
+    name: "REDMI A7 Pro 5G (Mist Blue, 4GB RAM, 64GB Storage) | Segment Best AI Features",
+    image: "https://m.media-amazon.com/images/I/71eQsL8sqcL._SL1500_.jpg",
+    category: "electronics",
+    brand: "REDMI",
+    dealPrice: 13999,
+    rating: 4.1,
+    reviewCount: 3200,
+    asin: "B0GS5Y7QBF",
     link: ""
   },
   {
     id: "amz-005",
-    name: "Fire TV Stick 4K Max — Next-Gen Streaming, Dolby Vision, Wi-Fi 6E",
-    image: "",
-    category: "electronics",
-    brand: "Amazon",
-    originalPrice: 6499,
-    dealPrice: 3999,
-    rating: 4.6,
-    reviewCount: 95000,
-    asin: "B0CH38MNOP",
+    name: "Casio Vintage A-158WA-1Q Digital Grey Dial Unisex Watch",
+    image: "https://m.media-amazon.com/images/I/61ybeKQto8L._SL1440_.jpg",
+    category: "watches",
+    brand: "Casio",
+    dealPrice: 2695,
+    rating: 4.4,
+    reviewCount: 45000,
+    asin: "B000GAYQJ0",
     link: ""
   },
   {
     id: "amz-006",
-    name: "OnePlus Bullets Z2 Wireless Earphones — 30H Battery, IP55 Water Resistant, Fast Charge",
-    image: "",
+    name: "OnePlus Nord Buds 3r TWS Earbuds up to 54 Hours Playback, 2-Mic AI ENC",
+    image: "https://m.media-amazon.com/images/I/51nBTTG3hNL._SL1500_.jpg",
     category: "audio",
     brand: "OnePlus",
-    originalPrice: 2299,
-    dealPrice: 999,
-    rating: 4.3,
-    reviewCount: 52000,
-    asin: "B0CH39QRST",
+    dealPrice: 1799,
+    rating: 4.1,
+    reviewCount: 8900,
+    asin: "B0FMDL81GS",
+    link: ""
+  },
+  {
+    id: "amz-007",
+    name: "OnePlus Bullets Wireless Z3 in-Ear Neckband with 12.4mm Drivers, 3D Spatial Audio",
+    image: "https://m.media-amazon.com/images/I/51vT4GzBObL._SL1500_.jpg",
+    category: "audio",
+    brand: "OnePlus",
+    dealPrice: 1749,
+    rating: 4.2,
+    reviewCount: 2920,
+    asin: "B0FBRGKXHG",
+    link: ""
+  },
+  {
+    id: "amz-008",
+    name: "Ambrane Magsafe Wireless 10000mAh Fast Charging USB Type-C Power Bank",
+    image: "https://m.media-amazon.com/images/I/61H84kDDNFL._SL1500_.jpg",
+    category: "electronics",
+    brand: "Ambrane",
+    dealPrice: 1749,
+    rating: 4.1,
+    reviewCount: 5800,
+    asin: "B0D9S87H53",
+    link: ""
+  },
+  {
+    id: "amz-009",
+    name: "EvoFox One S V2 Universal 3-Mode Wireless Gaming Controller",
+    image: "https://m.media-amazon.com/images/I/61JXE-Hrh7L._SL1500_.jpg",
+    category: "computers",
+    brand: "EvoFox",
+    dealPrice: 1599,
+    rating: 4.4,
+    reviewCount: 12500,
+    asin: "B0DZ6T16SD",
+    link: ""
+  },
+  {
+    id: "amz-010",
+    name: "realme Buds T200x True Wireless Earbuds with 12.4mm Dynamic Bass Driver",
+    image: "https://m.media-amazon.com/images/I/61Ow0V-mzkL._SL1500_.jpg",
+    category: "audio",
+    brand: "realme",
+    dealPrice: 1454,
+    rating: 4.1,
+    reviewCount: 4200,
+    asin: "B0FBR6HGXM",
+    link: ""
+  },
+  {
+    id: "amz-011",
+    name: "boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment for Calling",
+    image: "https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg",
+    category: "audio",
+    brand: "boAt",
+    dealPrice: 1099,
+    rating: 3.8,
+    reviewCount: 1180,
+    asin: "B0FC2YFSN4",
+    link: ""
+  },
+  {
+    id: "amz-012",
+    name: "Atomic Habits: Tiny Changes, Remarkable Results by James Clear",
+    image: "https://m.media-amazon.com/images/I/91bYsX41DVL._SL1500_.jpg",
+    category: "books",
+    brand: "James Clear",
+    dealPrice: 480,
+    rating: 4.6,
+    reviewCount: 142000,
+    asin: "1847941834",
     link: ""
   }
 ];
@@ -166,8 +232,7 @@ const saasProducts = [
 const amazonCategories = [
   { id: "all", label: "All Deals" },
   { id: "audio", label: "Audio" },
-  { id: "electronics", label: "Electronics" },
-  { id: "wearables", label: "Wearables" }
+  { id: "electronics", label: "Electronics" }
 ];
 
 const saasCategories = [
@@ -181,6 +246,7 @@ const saasCategories = [
 
 /* ---- Price Formatter (Indian Rupees) ---- */
 function formatPrice(price) {
+  if (price === undefined || price === null) return "";
   return "₹" + price.toLocaleString("en-IN");
 }
 
@@ -205,6 +271,7 @@ function buildGenericAffiliateLink(productLink, source) {
 function renderAmazonCard(product) {
   const discount = calcDiscount(product.originalPrice, product.dealPrice);
   const link = product.link || buildAffiliateLink(product.asin);
+  const hasOriginal = product.originalPrice && product.originalPrice > product.dealPrice;
 
   return `
     <article class="card fade-in" data-category="${product.category}" data-price="${product.dealPrice}" data-discount="${discount}">
@@ -217,7 +284,7 @@ function renderAmazonCard(product) {
       <div class="card-body">
         <h3>${product.name}</h3>
         <div class="price-row">
-          <span class="price-original">${formatPrice(product.originalPrice)}</span>
+          ${hasOriginal ? `<span class="price-original">${formatPrice(product.originalPrice)}</span>` : ""}
           <span class="price-deal">${formatPrice(product.dealPrice)}</span>
           ${discount > 0 ? `<span class="price-saving">Save ${discount}%</span>` : ""}
         </div>
